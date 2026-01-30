@@ -8,9 +8,10 @@ load_dotenv()
 
 groq_api_key = os.getenv("GROQ_API_KEY")
 
-llm = ChatGroq(model = 'llama-3.1-8b-instant', groq_api_key = groq_api_key)
+llm = ChatGroq(model = "llama-3.1-8b-instant", groq_api_key = groq_api_key)
 
-def generate_post(content_type : str, tone : str, temperature : float, topic: str, length: int):
+def generate_post(content_type : str, tone : str,  topic : str, length : int):
+
     system_prompt = """
 
     You're an expert content writer who creates engaging, professional content tailored to specific platforms and 
